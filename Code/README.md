@@ -1,3 +1,14 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [Archived](Archived/) | PlatformIO project files and examples (9 entry files). |
+| [Arduino](Arduino/) | Arduino sketches (9 entry files). |
+<!-- /ditronix-code-index -->
+
 **Board: AQIX ESP32-C6 (Air Quality Monitor IoT Weather Station) SDK**
 
 ------------
