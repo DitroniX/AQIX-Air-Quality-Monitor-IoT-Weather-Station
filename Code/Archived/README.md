@@ -6,8 +6,10 @@ PlatformIO project files and examples for this repository.
 
 These examples are organised by hardware revision. Match the board and revision to the example’s setup and flashing instructions before use.
 
-| Folder | Contents |
+### Firmware and reference
+
+| Example or folder | What it provides |
 | --- | --- |
-| [AQIX ESP32-C3 Version](AQIX%20ESP32-C3%20Version/) | PlatformIO project files and examples (9 entry files). |
+| [AQIX ESP32-C3 Version](AQIX%20ESP32-C3%20Version/) | Earlier examples for the named board revision. Match the hardware before flashing. |
 
 [All code examples](../)
