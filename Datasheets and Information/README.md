@@ -1,3 +1,59 @@
+# AQIX datasheets and design information
+
+<!-- ditronix-resource-guide -->
+
+Hardware reference files, component documents and design graphics available in this folder.
+
+[AQIX documentation](https://ditronix.github.io/projects/aqix/) · [Certification](../Certification/README.md)
+
+## Schematics and system overviews (PDF)
+
+- [AQIX ESP32C6 SDK v1.2603.102 Schematic BLK](AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
+- [AQIX ESP32C6 SDK v1.2603.102 Schematic](AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic.pdf)
+- [AQIX ESP32C3 SDK v1.2409.101P Schematic](Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf)
+
+## Datasheets, manuals and reference PDFs
+
+- [AQIX ESP32‐C3 Pin Mapping](Archived%20AQIX%20C3/AQIX%20ESP32%E2%80%90C3%20Pin%20Mapping.pdf)
+- [Espressif ESP32-C3 Series Datasheet](Archived%20AQIX%20C3/Espressif%20ESP32-C3%20Series%20Datasheet.pdf)
+- [Espressif ESP32-C3-MINI-1 Datasheet](Archived%20AQIX%20C3/Espressif%20ESP32-C3-MINI-1%20Datasheet.pdf)
+- [WCH CH340K USB UART Datasheet](Archived%20AQIX%20C3/WCH%20CH340K%20USB%20UART%20Datasheet.pdf)
+- [AT24C32-64 EEPROM Datasheet](AT24C32-64%20EEPROM%20Datasheet.pdf)
+- [BME280 DS001-10 Datasheet](BME280_DS001-10%20Datasheet.pdf)
+- [ESP32-C6 Mini 1 Datasheet](ESP32-C6%20Mini%201%20Datasheet.pdf)
+- [ESP32-C6 Technical Reference Manual](ESP32-C6%20Technical%20Reference%20Manual.pdf)
+- [SCD4x Application Note Low Power Operation](SCD4x%20Application%20Note%20Low%20Power%20Operation.pdf)
+- [SCD4x Datasheet](SCD4x%20Datasheet.pdf)
+- [Sensirion SCD40 SCD41 CO2 Sensor](Sensirion%20SCD40%20SCD41%20CO2%20Sensor.pdf)
+- [SFH 2440 L Datasheet](SFH%202440%20L%20Datasheet.pdf)
+- [TOGIALED S1615 RGB Datasheet](TOGIALED%20S1615%20RGB%20Datasheet.pdf)
+
+## Board graphics and illustrations
+
+- [2.4 GHz Foldable Antenna and Pigtail Cable](2.4%20GHz%20Foldable%20Antenna%20and%20Pigtail%20Cable.png)
+- [2.4 GHz Foldable Antenna with Pigtail Cable](2.4%20GHz%20Foldable%20Antenna%20with%20Pigtail%20Cable.jpg)
+- [AQIX - Product Features](AQIX%20-%20Product%20Features.png)
+- [AQIX ESP32C6 SDK Pin Matrix](AQIX%20ESP32C6%20SDK%20Pin%20Matrix.png)
+- [AQIX Features](AQIX%20Features.png)
+- [AQIX SCD40 - Product Features](AQIX%20SCD40%20-%20Product%20Features.png)
+- [AQIX SCD41 - Product Features](AQIX%20SCD41%20-%20Product%20Features.png)
+- [AQIX - Product Features](Archived%20AQIX%20C3/AQIX%20-%20Product%20Features.png)
+- [AQIX ESP32C3 SDK v1.2409.101P Schematic](Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.png)
+- [AQIX ESP32C3-1 SDK Board](Archived%20AQIX%20C3/AQIX%20ESP32C3-1%20SDK%20Board.jpg)
+- [AQIX ESP32C3-1 SDK Kit](Archived%20AQIX%20C3/AQIX%20ESP32C3-1%20SDK%20Kit.jpg)
+- [AQIX ESP32‐C3 Pin Mapping](Archived%20AQIX%20C3/AQIX%20ESP32%E2%80%90C3%20Pin%20Mapping.png)
+- [AQIX Features](Archived%20AQIX%20C3/AQIX%20Features.png)
+- [AQIX-ESPESP32C3-1-N4-SDK v1.2409.100-PROTO PCA bottom](Archived%20AQIX%20C3/AQIX-ESPESP32C3-1-N4-SDK%20v1.2409.100-PROTO_PCA_bottom.png)
+- [AQIX-ESPESP32C3-1-N4-SDK v1.2409.100-PROTO PCA top](Archived%20AQIX%20C3/AQIX-ESPESP32C3-1-N4-SDK%20v1.2409.100-PROTO_PCA_top.png)
+- [AQIX-ESPESP32C3-1U-N4-SDK v1.2409.100-PROTO PCA top](Archived%20AQIX%20C3/AQIX-ESPESP32C3-1U-N4-SDK%20v1.2409.100-PROTO_PCA_top.png)
+- [DitroniX.net STEM IoT eBay](DitroniX.net%20STEM%20IoT%20eBay.jpg)
+- [DS18S20 External Temperature Probe with Cable](DS18S20%20External%20Temperature%20Probe%20with%20Cable.PNG)
+- [GitHub WiKi](GitHub%20WiKi.png)
+- [KickStarter-SupportUs](KickStarter-SupportUs.png)
+- [SCD40](SCD40.webp)
+
+## Repository notes
+
 **Board: AQIX ESP32-C6 (Air Quality Monitor IoT Weather Station) SDK**
 
 ------------
@@ -7,7 +63,7 @@ This folder contains applicable datasheets and AQIX design information.
 
 
 
-## **Further Information**
+#### **Further Information**
 
 Additional information, and other technical details on this project, may be found in the related repository pages.
 
@@ -23,26 +79,6 @@ Additional information, and other technical details on this project, may be foun
  - **Discussions** *(Related Repository User Discussion Forum)*
  - **Issues** *(Related Repository Technical Issues and Fixes)*
 
-***
+---
 
-We value our Customers, Users of our designs and STEM Communities, all over the World . Should you have any other questions, or feedback to share to others, please feel free to:
-
-* Visit the related [Project](https://github.com/DitroniX?tab=repositories) *plus the related* **Discussions** and **Wiki** Pages.  See tab in each separate repository.
-* **Project Community Information** can be found at https://www.hackster.io/DitroniX
-* [DitroniX.net Website - Contact Us](https://ditronix.net/contact/)
-* **Twitter**: [https://twitter.com/DitroniX](https://twitter.com/DitroniX)
-* [Supporting the STEM Projects - BuyMeACoffee](https://www.buymeacoffee.com/DitroniX)
-*  **LinkedIN**: [https://www.linkedin.com/in/g8puo/](https://www.linkedin.com/in/g8puo/)
-
-***Dave Williams, Maidstone, UK.***
-
-Electronics Engineer | Software Developer | R&D Support | RF Engineering | Product Certification and Testing | STEM Ambassador
-
-## STEM
-
-**Supporting [STEM Learning](https://www.stem.org.uk/)**
-
-Life is one long exciting learning curve, help others by setting the seed to knowledge.
-
-![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
+DitroniX · STEM technology for the community · AQIX
