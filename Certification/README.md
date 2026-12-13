@@ -6,7 +6,11 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 [AQIX documentation](https://ditronix.github.io/projects/aqix/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
 
-## Europe (CE)
+## RF Module Certification
+
+These reports cover the named radio modules and the tests identified in each report.
+
+### Europe (CE)
 
 **United Kingdom.** Great Britain recognises CE marking for products covered by the applicable regulations. In Northern Ireland, CE marking applies under the relevant rules, with UKNI added where a UK conformity assessment body carries out a required third-party assessment. See [UK government guidance for Great Britain](https://www.gov.uk/guidance/placing-ukca-or-ce-marked-products-on-the-market-in-great-britain) and [Northern Ireland radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-northern-ireland).
 
@@ -15,7 +19,7 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 - [ESP32-C6-MINI-1 CE Certification](ESP32-C6-MINI-1%20CE%20Certification.pdf)
 - [ESP32-C6-MINI-1U CE Certification](ESP32-C6-MINI-1U%20CE%20Certification.pdf)
 
-## United States (FCC)
+### United States (FCC)
 
 - [ESP32-C3-MINI-1 FCC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20FCC%20Certification.pdf)
 - [ESP32-C3-MINI-1U FCC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20FCC%20Certification.pdf)
@@ -23,14 +27,14 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 - [ESP32-C6-MINI-1 FCC Certification](ESP32-C6-MINI-1%20FCC%20Certification.pdf)
 - [ESP32-C6-MINI-1U FCC Certification](ESP32-C6-MINI-1U%20FCC%20Certification.pdf)
 
-## Canada (IC / ISED)
+### Canada (IC / ISED)
 
 - [ESP32-C3-MINI-1 IC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20IC%20Certification.pdf)
 - [ESP32-C3-MINI-1U IC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20IC%20Certification.pdf)
 - [ESP32-C6-MINI-1 IC Certification](ESP32-C6-MINI-1%20IC%20Certification.pdf)
 - [ESP32-C6-MINI-1U IC Certification](ESP32-C6-MINI-1U%20IC%20Certification.pdf)
 
-## Other regional documents
+### Other regional documents
 
 - [ESP32-C3-MINI-1 NCC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20NCC%20Certification.pdf)
 - [ESP32-C3-MINI-1 SRRC](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20SRRC.pdf)
@@ -41,6 +45,11 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 - [ESP32-C6-MINI-1 NCC](ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
 - [ESP32-C6-MINI-1 RCM Certification](ESP32-C6-MINI-1%20RCM%20Certification.pdf)
 - [ESP32-C6-MINI-1 TELEC Certification](ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
+
+### Other certification PDFs module reports
+
+- [ESP32-C3-MINI-1 ANATEL Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20ANATEL%20Certification.pdf)
+- [ESP32-C3-MINI-1 Wi-Fi Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20Wi-Fi%20Certification.pdf)
 
 ## Wireless programme and interoperability records
 
@@ -54,11 +63,9 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 ## Other certification PDFs
 
 - [ESP32-C3-MINI-1 ACMA DoC](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20ACMA%20DoC.pdf)
-- [ESP32-C3-MINI-1 ANATEL Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20ANATEL%20Certification.pdf)
 - [ESP32-C3-MINI-1 KCC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20KCC%20Certification.pdf)
 - [ESP32-C3-MINI-1 RSM DoC](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20RSM%20DoC.pdf)
 - [ESP32-C3-MINI-1 SIRIM Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20SIRIM%20Certification.pdf)
-- [ESP32-C3-MINI-1 Wi-Fi Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1%20Wi-Fi%20Certification.pdf)
 - [ESP32-C3-MINI-1U KCC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20KCC%20Certification.PDF)
 - [Sensirion REACH RoHS HalFree CO2 Sensors](Sensirion%20REACH%20RoHS%20HalFree%20CO2%20Sensors.pdf)
 - [Sensirion SCD4 Calibration Certification](Sensirion%20SCD4%20Calibration%20Certification.pdf)
