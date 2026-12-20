@@ -1,0 +1,1286 @@
+{
+  "project": "AQIX",
+  "revision": "1.2603.102",
+  "source": "AQIX ESP32C6 SCD41 SDK v1.2603.102.sch",
+  "sourceSha256": "850e00f76312c89337dee7146645cdd4a0c863eab64e4d93fc265d19d959b4a3",
+  "sheets": 1,
+  "diagram": "aqix-Board-Devices-and-Interfaces-1.2603.102-r2.svg",
+  "scope": "Functional diagram: named devices plus explicitly grouped supporting components. Supply symbols and drawing frames have no physical package and are excluded.",
+  "parts": [
+    {
+      "reference": "C8",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R22",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "VBAT"
+      ]
+    },
+    {
+      "reference": "C33",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "VBAT"
+      ]
+    },
+    {
+      "reference": "JP5",
+      "device": "12A-TB",
+      "package": "PIN-TB2-5.08",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "VIN"
+      ]
+    },
+    {
+      "reference": "R11",
+      "device": "1M",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "GPIO, analogue, and local control",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "LIGHT"
+      ]
+    },
+    {
+      "reference": "B1",
+      "device": "CR123A",
+      "package": "XTALRR3800W180L4400T1900H900B",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "BATT",
+        "GND"
+      ]
+    },
+    {
+      "reference": "PD1",
+      "device": "SFH2440",
+      "package": "SFH_2440_(JLC)",
+      "sheets": [
+        1
+      ],
+      "block": "GPIO, analogue, and local control",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3",
+        "LIGHT"
+      ]
+    },
+    {
+      "reference": "U1",
+      "device": "BME280",
+      "package": "PSON65P250X250X100-8N-BME280",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3",
+        "GND",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "S1",
+      "device": "SW",
+      "package": "TACTILE_SWITCH_SMD_4.5MM",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!RST",
+        "GND"
+      ]
+    },
+    {
+      "reference": "S2",
+      "device": "SW",
+      "package": "TACTILE_SWITCH_SMD_4.5MM",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!PGM",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C23",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "VUART"
+      ]
+    },
+    {
+      "reference": "D4",
+      "device": "1N5819WS",
+      "package": "SOD323-1N5819",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "VBUS",
+        "VIN"
+      ]
+    },
+    {
+      "reference": "JP3",
+      "device": "DNP",
+      "package": "1X04",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$14",
+        "N$7",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "C9",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "SJ3",
+      "device": "PAD-SJ2W-CLOSED",
+      "package": "SJ2WWC",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "N$7"
+      ]
+    },
+    {
+      "reference": "SJ4",
+      "device": "PAD-SJ2W-CLOSED",
+      "package": "SJ2WWC",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "N$14"
+      ]
+    },
+    {
+      "reference": "J2",
+      "device": "TYPE C",
+      "package": "USB-LTH-TYPE-C-16P-V",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "D-_N",
+        "D+_P",
+        "GND",
+        "N$23",
+        "N$24",
+        "VBUS"
+      ]
+    },
+    {
+      "reference": "C25",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!PGM",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C24",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!RST",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R1",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$21",
+        "RGB_RED"
+      ]
+    },
+    {
+      "reference": "R2",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$22",
+        "RGB_GREEN"
+      ]
+    },
+    {
+      "reference": "R3",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$20",
+        "RGB_BLUE"
+      ]
+    },
+    {
+      "reference": "R4",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "N$39"
+      ]
+    },
+    {
+      "reference": "U9",
+      "device": "CH340K",
+      "package": "ESOP-10-EP-150MIL-CH340K",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Named device card",
+      "nets": [
+        "D-_N",
+        "D+_P",
+        "DTR",
+        "GND",
+        "RTS",
+        "USB_RXD",
+        "USB_TXD",
+        "VUART"
+      ]
+    },
+    {
+      "reference": "R25",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$24"
+      ]
+    },
+    {
+      "reference": "R26",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$23"
+      ]
+    },
+    {
+      "reference": "D1",
+      "device": "RGB-CC",
+      "package": "LED_0606_RGBCC",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$20",
+        "N$21",
+        "N$22"
+      ]
+    },
+    {
+      "reference": "C1",
+      "device": "12pF",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$30"
+      ]
+    },
+    {
+      "reference": "C7",
+      "device": "12pF",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$29"
+      ]
+    },
+    {
+      "reference": "X1",
+      "device": "32.768kHz",
+      "package": "XTAL-3215-2P",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Named device card",
+      "nets": [
+        "N$29",
+        "N$30"
+      ]
+    },
+    {
+      "reference": "U10",
+      "device": "UMH3N",
+      "package": "SOT-363-UMT6",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Named device card",
+      "nets": [
+        "!PGM",
+        "!RST",
+        "DTR",
+        "RTS"
+      ]
+    },
+    {
+      "reference": "U8",
+      "device": "TPD4E1U06DCKR",
+      "package": "SOT-363-TPD4E1U06DCKR",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Named device card",
+      "nets": [
+        "D-_N",
+        "D+_P",
+        "GND",
+        "VBUS"
+      ]
+    },
+    {
+      "reference": "JP2",
+      "device": "PINHD-1X3R",
+      "package": "1X03",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "DOW",
+        "GND"
+      ]
+    },
+    {
+      "reference": "SJ1",
+      "device": "PAD-SJ1W-CLOSED",
+      "package": "SJ1WWC",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "DOW",
+        "N$39"
+      ]
+    },
+    {
+      "reference": "U5",
+      "device": "SCD41",
+      "package": "XDCR_SCD40-D-R2",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3",
+        "GND",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "C26",
+      "device": "DNP",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "VIN"
+      ]
+    },
+    {
+      "reference": "C28",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3_ISO",
+        "GND"
+      ]
+    },
+    {
+      "reference": "SJ6",
+      "device": "PAD-SJ1W-CLOSED",
+      "package": "SJ1WWC",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3_ISO",
+        "VUART"
+      ]
+    },
+    {
+      "reference": "C14",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "U7",
+      "device": "AMS1117 3V3",
+      "package": "SOT230P700X180-4N-AMS1117_T",
+      "sheets": [
+        1
+      ],
+      "block": "Supply and power distribution",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3_ISO",
+        "GND",
+        "VIN"
+      ]
+    },
+    {
+      "reference": "C27",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3_ISO",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C20",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "GPIO, analogue, and local control",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "LIGHT"
+      ]
+    },
+    {
+      "reference": "C15",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C29",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3_ISO",
+        "GND"
+      ]
+    },
+    {
+      "reference": "JP1",
+      "device": "DNP",
+      "package": "1X04",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "C6",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C16",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C17",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "3V1",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "VBAT",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "VBAT"
+      ]
+    },
+    {
+      "reference": "VIN",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "VIN"
+      ]
+    },
+    {
+      "reference": "D5",
+      "device": "1N5819WS",
+      "package": "SOD323-1N5819",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "BATT"
+      ]
+    },
+    {
+      "reference": "R20",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GP08"
+      ]
+    },
+    {
+      "reference": "U2",
+      "device": "ESP32-C6",
+      "package": "ESP32-C6-MINI-1-N4",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Named device card",
+      "nets": [
+        "!PGM",
+        "!RST",
+        "+3V3",
+        "DOW",
+        "GND",
+        "GP08",
+        "GP12",
+        "GPIO_PWM",
+        "LIGHT",
+        "N$29",
+        "N$30",
+        "RGB_BLUE",
+        "RGB_GREEN",
+        "RGB_RED",
+        "SCL",
+        "SDA",
+        "USB_RXD",
+        "USB_TXD",
+        "VBAT"
+      ]
+    },
+    {
+      "reference": "C4",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C3",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "R13",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "R14",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "SCL"
+      ]
+    },
+    {
+      "reference": "R16",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!RST",
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "R18",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Serial interfaces and programming",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "!PGM",
+        "+3V3"
+      ]
+    },
+    {
+      "reference": "U6",
+      "device": "P24C64C",
+      "package": "SON50P300X200X55-9T170X160N-P24C64C",
+      "sheets": [
+        1
+      ],
+      "block": "I²C devices",
+      "coverage": "Named device card",
+      "nets": [
+        "+3V3",
+        "GND",
+        "SCL",
+        "SDA"
+      ]
+    },
+    {
+      "reference": "C18",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C19",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C5",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "SJ7",
+      "device": "PAD-SJ1W-CLOSED",
+      "package": "SJ1WWC",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "+3V3_ISO"
+      ]
+    },
+    {
+      "reference": "C30",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3_ISO",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C31",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3_ISO",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C32",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3_ISO",
+        "GND"
+      ]
+    },
+    {
+      "reference": "U4",
+      "device": "2N7002DW",
+      "package": "SOT-363-2N7002",
+      "sheets": [
+        1
+      ],
+      "block": "GPIO, analogue, and local control",
+      "coverage": "Named device card",
+      "nets": [
+        "GND",
+        "GPIO_PWM",
+        "N$4"
+      ]
+    },
+    {
+      "reference": "C2",
+      "device": "10u 6V3",
+      "package": "CHIP_RC_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "GND"
+      ]
+    },
+    {
+      "reference": "C22",
+      "device": "100n 10V",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "VBUS"
+      ]
+    },
+    {
+      "reference": "LIGHT",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "GPIO, analogue, and local control",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "LIGHT"
+      ]
+    },
+    {
+      "reference": "GP1",
+      "device": "TP",
+      "package": "TESTPOINT_ROUND_1MM",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GP12"
+      ]
+    },
+    {
+      "reference": "JP7",
+      "device": "DNP",
+      "package": "1X02",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$4"
+      ]
+    },
+    {
+      "reference": "R23",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$24"
+      ]
+    },
+    {
+      "reference": "R24",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$23"
+      ]
+    },
+    {
+      "reference": "R27",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Controller and host",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "GPIO_PWM"
+      ]
+    },
+    {
+      "reference": "D3",
+      "device": "Green",
+      "package": "CHIPLED_0402",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$5"
+      ]
+    },
+    {
+      "reference": "R5",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$8",
+        "VIN"
+      ]
+    },
+    {
+      "reference": "JP6",
+      "device": "2P",
+      "package": "1X02_2MM",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "+3V3",
+        "BATT"
+      ]
+    },
+    {
+      "reference": "SJ5",
+      "device": "PAD-SJ1W",
+      "package": "SJ1W",
+      "sheets": [
+        1
+      ],
+      "block": "GPIO, analogue, and local control",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "LIGHT",
+        "N$6"
+      ]
+    },
+    {
+      "reference": "R12",
+      "device": "1M",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "GND",
+        "N$6"
+      ]
+    },
+    {
+      "reference": "R7",
+      "device": "10K0",
+      "package": "CHIP_RC_0201",
+      "sheets": [
+        1
+      ],
+      "block": "Supporting circuitry and interconnect",
+      "coverage": "Grouped supporting circuit / interconnect; exact part retained in coverage table",
+      "nets": [
+        "N$5",
+        "N$8"
+      ]
+    }
+  ],
+  "excludedDrawingSymbols": [
+    "P+4",
+    "GND2",
+    "P+9",
+    "P+3",
+    "GND14",
+    "GND17",
+    "GND18",
+    "P+5",
+    "GND3",
+    "P+7",
+    "GND21",
+    "GND4",
+    "GND1",
+    "GND5",
+    "GND6",
+    "P+8",
+    "GND10",
+    "GND38",
+    "GND39",
+    "GND41",
+    "GND44",
+    "GND48",
+    "GND52",
+    "GND54",
+    "P+24",
+    "GND58",
+    "GND22",
+    "GND23",
+    "GND24",
+    "P+1",
+    "P+6",
+    "GND25",
+    "GND12",
+    "P+2",
+    "GND13",
+    "GND20",
+    "P+10",
+    "GND26",
+    "GND28",
+    "P+11",
+    "GND29",
+    "GND15",
+    "P+15",
+    "GND30",
+    "P+16",
+    "P+17",
+    "GND8",
+    "P+19",
+    "GND31",
+    "P+20",
+    "GND72",
+    "P+25",
+    "GND73",
+    "GND74",
+    "GND75",
+    "GND11",
+    "GND16",
+    "GND27",
+    "GND32",
+    "GND33",
+    "AIR-QUALITY-MONITOR-IOT-WEATHER-STATION",
+    "GND35",
+    "GND37",
+    "GND36",
+    "GND42",
+    "GND43",
+    "GND46",
+    "GND19"
+  ]
+}
