@@ -98,3 +98,6 @@ Code/
 ├── Arduino/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki/Board-Devices-and-Functions)
