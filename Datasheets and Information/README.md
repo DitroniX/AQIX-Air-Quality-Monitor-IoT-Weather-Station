@@ -14,7 +14,7 @@ Hardware reference files, component documents and design graphics available in t
 
 ## Datasheets, manuals and reference PDFs
 
-- [AQIX ESP32‐C3 Pin Mapping](Archived%20AQIX%20C3/AQIX%20ESP32%E2%80%90C3%20Pin%20Mapping.pdf)
+- [AQIX ESP32‐C3 Pin Mapping](Archived%20AQIX%20C3/AQIX%20ESP32-C3%20Pin%20Mapping.pdf)
 - [Espressif ESP32-C3 Series Datasheet](Archived%20AQIX%20C3/Espressif%20ESP32-C3%20Series%20Datasheet.pdf)
 - [Espressif ESP32-C3-MINI-1 Datasheet](Archived%20AQIX%20C3/Espressif%20ESP32-C3-MINI-1%20Datasheet.pdf)
 - [WCH CH340K USB UART Datasheet](Archived%20AQIX%20C3/WCH%20CH340K%20USB%20UART%20Datasheet.pdf)
@@ -41,7 +41,7 @@ Hardware reference files, component documents and design graphics available in t
 - [AQIX ESP32C3 SDK v1.2409.101P Schematic](Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.png)
 - [AQIX ESP32C3-1 SDK Board](Archived%20AQIX%20C3/AQIX%20ESP32C3-1%20SDK%20Board.jpg)
 - [AQIX ESP32C3-1 SDK Kit](Archived%20AQIX%20C3/AQIX%20ESP32C3-1%20SDK%20Kit.jpg)
-- [AQIX ESP32‐C3 Pin Mapping](Archived%20AQIX%20C3/AQIX%20ESP32%E2%80%90C3%20Pin%20Mapping.png)
+- [AQIX ESP32‐C3 Pin Mapping](Archived%20AQIX%20C3/AQIX%20ESP32-C3%20Pin%20Mapping.png)
 - [AQIX Features](Archived%20AQIX%20C3/AQIX%20Features.png)
 - [AQIX-ESPESP32C3-1-N4-SDK v1.2409.100-PROTO PCA bottom](Archived%20AQIX%20C3/AQIX-ESPESP32C3-1-N4-SDK%20v1.2409.100-PROTO_PCA_bottom.png)
 - [AQIX-ESPESP32C3-1-N4-SDK v1.2409.100-PROTO PCA top](Archived%20AQIX%20C3/AQIX-ESPESP32C3-1-N4-SDK%20v1.2409.100-PROTO_PCA_top.png)

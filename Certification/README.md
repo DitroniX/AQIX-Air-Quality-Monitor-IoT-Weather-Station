@@ -42,7 +42,7 @@ These reports cover the named radio modules and the tests identified in each rep
 - [ESP32-C3-MINI-1U NCC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20NCC%20Certification.pdf)
 - [ESP32-C3-MINI-1U SRRC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20SRRC%20Certification.pdf)
 - [ESP32-C3-MINI-1U TELEC Certification](AQIX%20ESP32-C3%20Original/ESP32-C3-MINI-1U%20TELEC%20Certification.pdf)
-- [ESP32-C6-MINI-1 NCC](ESP32-C6-MINI-1%20NCC%C2%A0.pdf)
+- [ESP32-C6-MINI-1 NCC](ESP32-C6-MINI-1%20NCC.pdf)
 - [ESP32-C6-MINI-1 RCM Certification](ESP32-C6-MINI-1%20RCM%20Certification.pdf)
 - [ESP32-C6-MINI-1 TELEC Certification](ESP32-C6-MINI-1%20TELEC%20Certification.pdf)
 
