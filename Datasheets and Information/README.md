@@ -1,16 +1,21 @@
 # AQIX datasheets and design information
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| ESP32C6 SDK v1.2603.102 | [Colour](AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic.pdf) | [BK (black)](AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic%20BLK.pdf) |
+| ESP32C3 SDK v1.2409.101P (archived) | [Colour](Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf) | Not Available |
+<!-- schematic-pdf-table:end -->
+
 <!-- ditronix-resource-guide -->
 
 Hardware reference files, component documents and design graphics available in this folder.
 
 [AQIX documentation](https://ditronix.github.io/projects/aqix/) · [Certification](../Certification/README.md)
-
-## Schematics and system overviews (PDF)
-
-- [AQIX ESP32C6 SDK v1.2603.102 Schematic BLK](AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
-- [AQIX ESP32C6 SDK v1.2603.102 Schematic](AQIX%20ESP32C6%20SDK%20v1.2603.102%20Schematic.pdf)
-- [AQIX ESP32C3 SDK v1.2409.101P Schematic](Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.pdf)
 
 ## Datasheets, manuals and reference PDFs
 
@@ -38,7 +43,6 @@ Hardware reference files, component documents and design graphics available in t
 - [AQIX SCD40 - Product Features](AQIX%20SCD40%20-%20Product%20Features.png)
 - [AQIX SCD41 - Product Features](AQIX%20SCD41%20-%20Product%20Features.png)
 - [AQIX - Product Features](Archived%20AQIX%20C3/AQIX%20-%20Product%20Features.png)
-- [AQIX ESP32C3 SDK v1.2409.101P Schematic](Archived%20AQIX%20C3/AQIX%20ESP32C3%20SDK%20v1.2409.101P%20Schematic.png)
 - [AQIX ESP32C3-1 SDK Board](Archived%20AQIX%20C3/AQIX%20ESP32C3-1%20SDK%20Board.jpg)
 - [AQIX ESP32C3-1 SDK Kit](Archived%20AQIX%20C3/AQIX%20ESP32C3-1%20SDK%20Kit.jpg)
 - [AQIX ESP32‐C3 Pin Mapping](Archived%20AQIX%20C3/AQIX%20ESP32-C3%20Pin%20Mapping.png)
@@ -59,9 +63,6 @@ Hardware reference files, component documents and design graphics available in t
 ------------
 
 This folder contains applicable datasheets and AQIX design information.
-
-
-
 
 #### **Further Information**
 
