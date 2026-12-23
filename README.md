@@ -1,8 +1,11 @@
 ## AQIX ESP32-C6 SCD40 SCD41 BME280 (Air Quality Monitor IoT Weather Station) SDK
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
+<!-- ditronix-guide-links -->
+## Find a guide
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/GitHub%20WiKi.png?raw=true)](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/wiki)
+[Project overview](https://docs.ditronix.net/projects/aqix/) · [Code docs](https://docs.ditronix.net/code/AQIX-Air-Quality-Monitor-IoT-Weather-Station/) · [FAQ](https://docs.ditronix.net/projects/aqix/FAQ) · [Board devices](https://docs.ditronix.net/projects/aqix/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/discussions)
+<!-- /ditronix-guide-links -->
 
 **New updated STEM Board for March 2026**
 
@@ -170,4 +173,3 @@ Code/
 
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
-
