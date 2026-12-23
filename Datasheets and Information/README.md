@@ -83,3 +83,20 @@ Additional information, and other technical details on this project, may be foun
 ---
 
 DitroniX · STEM technology for the community · AQIX
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="2.4%20GHz%20Foldable%20Antenna%20and%20Pigtail%20Cable.png" alt="2.4 GHz Foldable Antenna and Pigtail Cable" width="180" loading="lazy">](2.4%20GHz%20Foldable%20Antenna%20and%20Pigtail%20Cable.png)<br>[2.4 GHz Foldable Antenna and Pigtail Cable.png](2.4%20GHz%20Foldable%20Antenna%20and%20Pigtail%20Cable.png) | [<img src="2.4%20GHz%20Foldable%20Antenna%20with%20Pigtail%20Cable.jpg" alt="2.4 GHz Foldable Antenna with Pigtail Cable" width="180" loading="lazy">](2.4%20GHz%20Foldable%20Antenna%20with%20Pigtail%20Cable.jpg)<br>[2.4 GHz Foldable Antenna with Pigtail Cable.jpg](2.4%20GHz%20Foldable%20Antenna%20with%20Pigtail%20Cable.jpg) | [<img src="AQIX%20-%20Product%20Features.png" alt="AQIX - Product Features" width="180" loading="lazy">](AQIX%20-%20Product%20Features.png)<br>[AQIX - Product Features.png](AQIX%20-%20Product%20Features.png) |
+| [<img src="AQIX%20ESP32C6%20SDK%20Pin%20Matrix.png" alt="AQIX ESP32C6 SDK Pin Matrix" width="180" loading="lazy">](AQIX%20ESP32C6%20SDK%20Pin%20Matrix.png)<br>[AQIX ESP32C6 SDK Pin Matrix.png](AQIX%20ESP32C6%20SDK%20Pin%20Matrix.png) | [<img src="AQIX%20Features.png" alt="AQIX Features" width="180" loading="lazy">](AQIX%20Features.png)<br>[AQIX Features.png](AQIX%20Features.png) | [<img src="AQIX%20SCD40%20-%20Product%20Features.png" alt="AQIX SCD40 - Product Features" width="180" loading="lazy">](AQIX%20SCD40%20-%20Product%20Features.png)<br>[AQIX SCD40 - Product Features.png](AQIX%20SCD40%20-%20Product%20Features.png) |
+| [<img src="AQIX%20SCD41%20-%20Product%20Features.png" alt="AQIX SCD41 - Product Features" width="180" loading="lazy">](AQIX%20SCD41%20-%20Product%20Features.png)<br>[AQIX SCD41 - Product Features.png](AQIX%20SCD41%20-%20Product%20Features.png) | [<img src="DitroniX.net%20STEM%20IoT%20eBay.jpg" alt="DitroniX.net STEM IoT eBay" width="180" loading="lazy">](DitroniX.net%20STEM%20IoT%20eBay.jpg)<br>[DitroniX.net STEM IoT eBay.jpg](DitroniX.net%20STEM%20IoT%20eBay.jpg) | [<img src="DS18S20%20External%20Temperature%20Probe%20with%20Cable.PNG" alt="DS18S20 External Temperature Probe with Cable" width="180" loading="lazy">](DS18S20%20External%20Temperature%20Probe%20with%20Cable.PNG)<br>[DS18S20 External Temperature Probe with Cable.PNG](DS18S20%20External%20Temperature%20Probe%20with%20Cable.PNG) |
+| [<img src="GitHub%20WiKi.png" alt="GitHub WiKi" width="180" loading="lazy">](GitHub%20WiKi.png)<br>[GitHub WiKi.png](GitHub%20WiKi.png) | [<img src="KickStarter-SupportUs.png" alt="KickStarter-SupportUs" width="180" loading="lazy">](KickStarter-SupportUs.png)<br>[KickStarter-SupportUs.png](KickStarter-SupportUs.png) | [<img src="SCD40.webp" alt="SCD40" width="180" loading="lazy">](SCD40.webp)<br>[SCD40.webp](SCD40.webp) |
+<!-- /ditronix-image-thumbnails -->
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)
