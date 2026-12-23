@@ -4,12 +4,11 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/aqix/) · [Code docs](https://docs.ditronix.net/code/AQIX-Air-Quality-Monitor-IoT-Weather-Station/) · [FAQ](https://docs.ditronix.net/projects/aqix/FAQ) · [Board devices](https://docs.ditronix.net/projects/aqix/Board-Devices-and-Functions) · [Discussions](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/discussions)
+[Project overview](https://docs.ditronix.net/projects/aqix/) · [Code docs](https://docs.ditronix.net/code/AQIX-Air-Quality-Monitor-IoT-Weather-Station/) · [FAQ](https://docs.ditronix.net/projects/aqix/FAQ) · [Board devices](https://docs.ditronix.net/projects/aqix/Board-Devices-and-Functions) · [Board updates](https://docs.ditronix.net/projects/aqix/Updates) · [Discussions](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station/discussions)
 <!-- /ditronix-guide-links -->
 
 **New updated STEM Board for March 2026**
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/AQIX-Air-Quality-Monitor-IoT-Weather-Station?tab=readme-ov-file#updates)
 
 **New version of AQIX released**
 
